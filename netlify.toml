@@ -1,0 +1,14 @@
+# Netlify deploy settings. Every push to main rebuilds the site.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 7 needs Node 20.19+.
+  NODE_VERSION = "22"
+
+# Single-page app: serve index.html for every path so a refresh on /day-planner works.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
