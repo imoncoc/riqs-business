@@ -1,0 +1,68 @@
+/*
+ * Design tokens — the Tailwind equivalent of the MUI theme in the RiQS project.
+ * Always use these tokens (e.g. `bg-brand-500`, `text-text-primary`, `rounded-md`, `shadow-card`).
+ * Never hardcode hex colors, px sizes, radii or shadows in components.
+ */
+@theme {
+  --font-sans: 'Figtree', 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand — same scale as RiQS (`static_brand` in l3-react-riqs-business/src/theme/colors.ts).
+     Primary = brand-500 #2A9F7A. */
+  --color-brand-50: #effaf5;
+  --color-brand-100: #d7f4e5;
+  --color-brand-200: #b3e7d0;
+  --color-brand-300: #81d4b4;
+  --color-brand-400: #4cbb94;
+  --color-brand-500: #2a9f7a;
+  --color-brand-600: #1d8062;
+  --color-brand-700: #145e4a;
+  --color-brand-800: #145141;
+  --color-brand-900: #08261f;
+
+  /* Secondary — same as RiQS (`DEFAULT_SECONDARY` in l3-react-riqs-business/src/theme/colors.ts).
+     A single dark navy, not a scale. */
+  --color-secondary-main: #032f48;
+  --color-secondary-contrast: #ffffff;
+
+  /* Semantic */
+  --color-success-main: #16a34a;
+  --color-success-surface: #dcfce7;
+  --color-warning-main: #d97706;
+  --color-warning-surface: #fef3c7;
+  --color-error-main: #dc2626;
+  --color-error-surface: #fee2e2;
+  --color-info-main: #0284c7;
+  --color-info-surface: #e0f2fe;
+
+  /* Surfaces & text (light) — overridden for dark mode below */
+  --color-bg-1: #f4f6f8;
+  --color-bg-2: #ffffff;
+  --color-border: #e3e8ee;
+  --color-text-primary: #1f2a37;
+  --color-text-secondary: #5b6775;
+  --color-text-disabled: #9aa5b1;
+
+  /* Radius (matches RiQS tokens: xxs 8 / md 16 / xxl 32 / round) */
+  --radius-xxs: 8px;
+  --radius-md: 16px;
+  --radius-xxl: 32px;
+  --radius-round: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.06), 0 1px 3px rgb(16 24 40 / 0.1);
+  --shadow-dropdown: 0 12px 16px -4px rgb(16 24 40 / 0.08), 0 4px 6px -2px rgb(16 24 40 / 0.03);
+  --shadow-dialog: 0 24px 48px -12px rgb(16 24 40 / 0.18);
+}
+
+.dark {
+  --color-bg-1: #0f141a;
+  --color-bg-2: #19212b;
+  --color-border: #2a3440;
+  --color-text-primary: #eef2f6;
+  --color-text-secondary: #a5b0bd;
+  --color-text-disabled: #5f6b78;
+  --color-success-surface: #12301f;
+  --color-warning-surface: #33270f;
+  --color-error-surface: #3a1616;
+  --color-info-surface: #0f2a3a;
+}

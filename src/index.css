@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+@import './theme/tokens.css';
+
+/* Dark mode is driven by a `dark` class on <html> (see useApplyPreferences). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    @apply bg-bg-1 font-sans text-text-primary antialiased;
+  }
+
+  body {
+    @apply min-h-screen;
+  }
+}

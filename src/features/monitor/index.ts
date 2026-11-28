@@ -1,0 +1,3 @@
+// Monitor feature: business rules only for now (docs/business/monitor-business-rules.*.md).
+// The page is not exported — the router lazy-loads it.
+export {};
